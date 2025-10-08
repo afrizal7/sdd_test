@@ -85,10 +85,32 @@
 ### Functional Requirements
 
 - **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
+- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]
 - **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
+
+### Constitutional Compliance Requirements
+
+**Code Quality Standards**:
+- **CQ-001**: All code MUST follow consistent formatting and naming conventions
+- **CQ-002**: Code MUST include comprehensive documentation and comments
+- **CQ-003**: Implementation MUST adhere to SOLID principles where applicable
+
+**Testing Standards**:
+- **TS-001**: Feature MUST have minimum 80% test coverage including unit and integration tests
+- **TS-002**: Tests MUST cover both happy path and error scenarios
+- **TS-003**: End-to-end tests MUST be included for complete user workflows
+
+**User Experience Consistency**:
+- **UX-001**: Interface MUST follow consistent design patterns and visual hierarchy
+- **UX-002**: All interactive elements MUST meet WCAG 2.1 AA accessibility standards
+- **UX-003**: User feedback MUST be collected and incorporated into design decisions
+
+**Performance Requirements**:
+- **PR-001**: Response times MUST meet defined benchmarks (e.g., <200ms for API calls)
+- **PR-002**: Resource utilization MUST stay within specified limits
+- **PR-003**: Performance MUST be monitored with alerting for degradation
 
 *Example of marking unclear requirements:*
 
@@ -109,7 +131,18 @@
 
 ### Measurable Outcomes
 
+**Core Functionality**:
 - **SC-001**: [Measurable metric, e.g., "Users can complete account creation in under 2 minutes"]
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
-- **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
-- **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+
+**Constitutional Compliance**:
+- **SC-003**: Code Quality - Achieve minimum 80% test coverage across all components
+- **SC-004**: Testing Standards - All critical user paths covered by end-to-end tests
+- **SC-005**: UX Consistency - 90% of users successfully complete primary task on first attempt
+- **SC-006**: Performance - Response times meet or exceed defined benchmarks (e.g., <200ms p95)
+- **SC-007**: Accessibility - WCAG 2.1 AA compliance verified through automated and manual testing
+- **SC-008**: Documentation - All public APIs documented with examples and usage guides
+
+**Business Impact**:
+- **SC-009**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+- **SC-010**: [Additional business metric aligned with feature goals]
